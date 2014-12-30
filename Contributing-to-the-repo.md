@@ -1,0 +1,1 @@
+Follow the instructions listed in the [middleman's branch](https://github.com/papers-we-love/papers-we-love.github.io/blob/middleman/README.md) to contribute to the site.
